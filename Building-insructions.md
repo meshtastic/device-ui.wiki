@@ -9,4 +9,5 @@ cd firmware && git submodule update --init --recursive --remote
 cd lib/device-ui/
 git pull
 cd ../..
-pio run -j8 -e t-deck-tft```
+pio run -j8 -e t-deck-tft
+```

@@ -9,6 +9,7 @@ cd firmware && git submodule update --init --recursive --remote
 cd lib/device-ui/
 git pull
 cd ../..
+
 pio run -e t-deck-tft #Build Only
 pio run -e t-deck-tft -t upload --upload-port /dev/tty{DEVICE} #Build and upload
 ```

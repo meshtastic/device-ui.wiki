@@ -1,4 +1,5 @@
-```sudo apt update
+```
+sudo apt update
 sudo apt install libpython3-dev
 sudo apt install python3-venv
 python3 -m venv meshtastic
@@ -16,6 +17,8 @@ pio run -e t-deck-tft -t upload --upload-port /dev/tty{DEVICE} #Build and upload
 ```
 
 ### To work with your own repo
+```
 cd lib/device-ui/
 git remote set-url origin https://your-url
 git pull
+```

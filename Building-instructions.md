@@ -19,6 +19,6 @@ pio run -e t-deck-tft -t upload --upload-port /dev/tty{DEVICE} #Build and upload
 ### To work with your own repo
 ```
 cd lib/device-ui/
-git remote set-url origin https://your-url
+git remote set-url origin https://your-git-url
 git pull
 ```
